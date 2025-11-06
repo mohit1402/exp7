@@ -1,0 +1,17 @@
+body {
+  background-color: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.app-card {
+  max-width: 700px;
+  margin: auto;
+  background-color: #ffffff;
+}
+
+.results-area {
+  background-color: #f8f9fa;
+}
